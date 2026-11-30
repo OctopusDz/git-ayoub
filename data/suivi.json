@@ -4925,13 +4925,6 @@
    "a_retenir": 33
   },
   {
-   "jour": "2026-10-31",
-   "ventes_ouvertes": 563,
-   "nouveaux_lots": 0,
-   "closes_ajoutees": 0,
-   "a_retenir": 33
-  },
-  {
    "jour": "2026-11-01",
    "ventes_ouvertes": 563,
    "nouveaux_lots": 0,
@@ -5332,6 +5325,13 @@
   },
   {
    "jour": "2026-11-29",
+   "ventes_ouvertes": 899,
+   "nouveaux_lots": 0,
+   "closes_ajoutees": 0,
+   "a_retenir": 10
+  },
+  {
+   "jour": "2026-11-30",
    "ventes_ouvertes": 899,
    "nouveaux_lots": 0,
    "closes_ajoutees": 0,
