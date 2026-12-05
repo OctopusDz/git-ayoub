@@ -5177,13 +5177,6 @@
  "historique_des_jours": [
   {
    "jour": "2026-11-05",
-   "ventes_ouvertes": 500,
-   "nouveaux_lots": 0,
-   "closes_ajoutees": 0,
-   "a_retenir": 34
-  },
-  {
-   "jour": "2026-11-05",
    "ventes_ouvertes": 496,
    "nouveaux_lots": 0,
    "closes_ajoutees": 0,
@@ -5593,6 +5586,13 @@
    "ventes_ouvertes": 824,
    "nouveaux_lots": 253,
    "closes_ajoutees": 86,
+   "a_retenir": 10
+  },
+  {
+   "jour": "2026-12-05",
+   "ventes_ouvertes": 824,
+   "nouveaux_lots": 0,
+   "closes_ajoutees": 0,
    "a_retenir": 10
   }
  ],
