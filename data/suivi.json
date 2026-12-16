@@ -5482,13 +5482,6 @@
  ],
  "historique_des_jours": [
   {
-   "jour": "2026-11-16",
-   "ventes_ouvertes": 222,
-   "nouveaux_lots": 0,
-   "closes_ajoutees": 0,
-   "a_retenir": 3
-  },
-  {
    "jour": "2026-11-17",
    "ventes_ouvertes": 222,
    "nouveaux_lots": 0,
@@ -5900,6 +5893,13 @@
    "nouveaux_lots": 0,
    "closes_ajoutees": 0,
    "a_retenir": 3
+  },
+  {
+   "jour": "2026-12-16",
+   "ventes_ouvertes": 150,
+   "nouveaux_lots": 0,
+   "closes_ajoutees": 4,
+   "a_retenir": 3
   }
  ],
  "lots_ouverts": [
@@ -5925,7 +5925,6 @@
   377655,
   377669,
   378676,
-  378691,
   378922,
   378947,
   378954,
@@ -5941,10 +5940,6 @@
   384670,
   385047,
   385346,
-  385693,
-  385711,
-  385728,
-  385738,
   386196,
   386363,
   386831,
@@ -5967,7 +5962,6 @@
   392369,
   392703,
   393503,
-  393552,
   393678,
   395030,
   395052,
